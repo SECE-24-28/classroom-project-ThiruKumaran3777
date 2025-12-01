@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+</head>
+<body>
+    <select>
+        <option>select ur district</option>
+        <option>Nellai</option>
+        <option>Madurai</option>
+    </select>
+    <ul>
+       <li>student-1</li>
+       <li>student-2</li>
+       <li>student-3</li>
+
+    </ul>
+    10<sup>2</sup>
+    <br>
+
+    log<sub>10</sub>
+    <marquee>Hello, <mark>Attakathizz!!!!!</mark></marquee>
+    <p>This is my first HTML page.</p>
+
+    <table border="1" style="margin:50px;">
+        <caption>contact</caption>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>street</th>        </tr>
+        <tr>
+            <td>thiru</td>
+            <td>18</td>
+            <td rowspan="2">abc</td>
+        </tr>
+        <tr>
+            <td>guhan</td>
+            <td>18</td>
+            
+        </tr>
+        <tr>
+            <td>thamil</td>
+            <td>19</td>
+            <td>abcde</td>
+        </tr>
+    </table>
+
+    <table border="1", style="margin: 50px;">
+        <caption>Hot Drinks</caption>
+        <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td> Espresso</td>
+            <td>Single shot of rich expresso</td>
+            <td>$80</td>
+        </tr>
+        <tr>
+            <td>Cappaucinno</td>
+            <td>Espresso with stemead milk and foam</td>
+            <td>$150</td>
+        </tr>
+        <tr>
+            <td>latte</td>
+            <td>Smoothm ezpresso with steamed milk</td>
+            <td>$160</td>
+        </tr>
+    </table>
+    <table border="1",style="margin:50px;">
+        <caption><b>Cold drinks & bakery</b></caption>
+        <tr>
+             <th>Item</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Iced americano</td>
+            <td>Espresso over ice and cold water</td>
+            <td>$140</td>
+        </tr>
+        <tr>
+            <td>cold Brew</td>
+            <td>Smooth cold-brewed coffee</td>
+            <td>$170</td>
+        </tr>
+        <tr>
+            <td>Chocolate Muffin</td>
+            <td>Freshly baked daily </td>
+            <td>$90</td>
+        </tr>
+    </table>
+</body>
+</html>
